@@ -5,14 +5,15 @@
 
 :root{
     --white:rgba(255, 255, 255, 1);
-    --white_alpha:rgba(255, 255, 255, 0.3);
+    --white_alpha:rgba(255, 255, 255, 0.882);
     --themecolor:rgba(254, 250, 224, 1);
     
     --textcolor:rgba(188, 108, 37, 1);
     --textcolor_l:rgba(188, 108, 37, .3);
     --textcolor_d:rgba(60, 42, 28, 1);
-    --textcolor_h:rgba(240, 180, 40, 1);
+    --textcolor_h:rgb(207, 196, 169);
     --textshadow:rgba(60, 42, 28, 0.5);
+    --color1:rgb(198, 51, 32);
 
     --swiper-theme-color:rgba(188, 108, 37, 1);
 }
@@ -155,12 +156,13 @@ aside .list{
 }
 
 .list:hover{
-    border-top: solid 5px var(--textcolor);
+    border-top: solid 5px var(--color1);
 	cursor:pointer;
 }
 
 .list.active{
-    border-top: solid 5px var(--textcolor);
+    border-top: solid 5px var(--color1);
+    color:var(--color1);
 	cursor:pointer;
 }
 
@@ -238,7 +240,7 @@ article{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:var(--textcolor);
+    background:var(--color1);
     color:var(--white);
 }
 
